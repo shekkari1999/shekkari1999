@@ -4,19 +4,18 @@ AI Engineer · MS Applied Machine Learning, University of Maryland · 2026
 
 ---
 
-I am an AI Engineer and an MS student in Applied Machine Learning at the University of Maryland, College Park. Before UMD, I worked as an AI Engineer at Atrium on a Pfizer R&D project, where I co-authored a **peer-reviewed publication** in *Clinical Trials* (SAGE), and spent three years as a Machine Learning Engineer at Tezo in India.
+I am an AI Engineer and an MS student in Applied Machine Learning at the University of Maryland, College Park. At Atrium, I built a document-generation system for a Pfizer engagement that reduced first-draft creation from days to minutes; the work was published in *Clinical Trials* (SAGE). Before that, I spent three years building machine-learning and data systems at Tezo.
 
-My work focuses on **LLM inference and post-training**. I build serving systems and training pipelines from scratch: custom Triton kernels, paged KV-cache, speculative decoding, and distributed orchestration with **NVIDIA Dynamo**.
+My work spans **LLM post-training, inference systems, coding agents, and computer vision**. I care about measurable evaluations, inspectable implementations, and the systems work required to move models beyond demos.
 
 ---
 
-**Active projects**
+**Selected projects**
 
-- [`minivllm`](https://github.com/shekkari1999/minivllm) — paged KV cache, continuous batching, and FCFS scheduling for Qwen2.5-7B; 2.6× throughput and 3.5× capacity on H100
-- [`triton-kernels`](https://github.com/shekkari1999/triton-kernels) — Triton kernels from vector add through FlashAttention-2; 16.9× speedup at 8K context on H100
-- [`coding-agent`](https://github.com/shekkari1999/coding-agent) — CLI coding agent with plan/act loop and self-hosted vLLM inference
-- [`reasoning`](https://github.com/shekkari1999/reasoning) — DeepSeek-R1-style post-training for Qwen2.5-3B: SFT + Dr.GRPO on GSM8K and MATH500
-- [`Agents`](https://github.com/shekkari1999/Agents) — agent framework with tools, MCP integration, and multi-step reasoning
+- [`reasoning`](https://github.com/shekkari1999/reasoning) — Qwen2.5-3B post-training with supervised fine-tuning and Dr. GRPO; evaluated end to end on GSM8K and MATH500
+- [`coding-agent`](https://github.com/shekkari1999/coding-agent) — LangGraph coding-agent CLI with repository-scoped E2B sandboxes and LangSmith observability
+- [`minivllm`](https://github.com/shekkari1999/minivllm) — Qwen2.5-7B inference engine with paged KV-cache allocation, FCFS scheduling, continuous batching, and H100 benchmarks
+- [`DiffusionSR`](https://github.com/shekkari1999/DiffusionSR) — 4× DIV2K image super-resolution with a time-conditioned U-Net, Swin attention, and residual diffusion
 
 ---
 
