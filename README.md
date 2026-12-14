@@ -1,26 +1,23 @@
 # Akhil Shekkari
 
-AI Engineer · MS Applied Machine Learning, University of Maryland · 2026
+AI Engineer · MS in Applied Machine Learning, University of Maryland
 
----
+I build and evaluate tool-using agents, retrieval systems, and LLMs. At Atrium, I built a document-generation system for a Pfizer engagement that reduced first-draft creation from days to minutes. The work was published in *Clinical Trials*. Before that, I spent three years building machine-learning and data systems at Tezo.
 
-I am an AI Engineer and an MS student in Applied Machine Learning at the University of Maryland, College Park. At Atrium, I built a document-generation system for a Pfizer engagement that reduced first-draft creation from days to minutes; the work was published in *Clinical Trials* (SAGE). Before that, I spent three years building machine-learning and data systems at Tezo.
-
-My work spans **LLM post-training, inference systems, coding agents, and computer vision**. I care about measurable evaluations, inspectable implementations, and the systems work required to move models beyond demos.
-
----
+[Portfolio](https://shekkari1999.github.io/) · [Résumé](https://shekkari1999.github.io/resume/)
 
 **Selected projects**
 
-- [`reasoning`](https://github.com/shekkari1999/reasoning) — Qwen2.5-3B post-training with supervised fine-tuning and Dr. GRPO; evaluated end to end on GSM8K and MATH500
-- [`coding-agent`](https://github.com/shekkari1999/coding-agent) — LangGraph coding-agent CLI with repository-scoped E2B sandboxes and LangSmith observability
-- [`minivllm`](https://github.com/shekkari1999/minivllm) — Qwen2.5-7B inference engine with paged KV-cache allocation, FCFS scheduling, continuous batching, and H100 benchmarks
-- [`DiffusionSR`](https://github.com/shekkari1999/DiffusionSR) — 4× DIV2K image super-resolution with a time-conditioned U-Net, Swin attention, and residual diffusion
+- [Clinical AI Agent & Eval Harness](https://github.com/shekkari1999/clinical-agent-harness) · LangGraph agents for FHIR tasks reached 93.7% success versus 78.4% for the reference agent on 205 held-out MedAgentBench v2 tasks using the same model.
+- [RAG for SEC Filings](https://github.com/shekkari1999/FinanceBench-RAG) · 75% accuracy on FinanceBench at 90% lower cost per query than providing the full document to the LLM.
+- **LLM Post-Training** · [Tool-calling fine-tuning](https://github.com/shekkari1999/qwen-fc-sft) improved Qwen2.5-3B tool-call accuracy from 58% to 82%. [Math reasoning post-training](https://github.com/shekkari1999/reasoning) raised GSM8K accuracy from 63.2% to 78.2% using SFT and Dr. GRPO.
+- [Mini-vLLM](https://github.com/shekkari1999/minivllm) · Paged KV caching and continuous batching delivered 2.6× the throughput of sequential decoding on an H100.
 
----
+[All projects](https://shekkari1999.github.io/projects/)
 
 **Writing**
 
+- [Building GPT from First Principles](https://pub.towardsai.net/building-gpt-from-first-principles-code-and-intuition-87b12ee0ec3d) on Towards AI
 - [GPU Fundamentals & LLM Inference Mental Models](https://gist.github.com/shekkari1999/7a528cb092c21c256068823390ebb510) — roofline model, memory estimation, arithmetic intensity, latency
 - [Context in LLMs: What Determines It, What It Costs, and What Actually Works](https://gist.github.com/shekkari1999/d70f2572267c30b99747791bfab00eb9) — architecture, extension methods, agent strategies
 - [Serving LLMs with vLLM on RunPod](https://gist.github.com/shekkari1999/3beea10ade914e62a8b41313f06719c0) — PagedAttention, continuous batching, cost benchmarks
